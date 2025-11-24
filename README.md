@@ -8,11 +8,3 @@ Este proyecto es parte de la **Actividad Evaluada M7_AE2_ABP** del curso de Prog
 * Servidor MySQL (XAMPP, MySQL Workbench, o servicio local)
 * `mysqlclient` (driver de conexión)
 
-## 🚀 Instalación y Configuración
-
-Sigue estos pasos para ejecutar el proyecto en tu entorno local:
-
-### 1. Clonar el repositorio
-```bash
-git clone [PEGA_AQUI_TU_LINK_DE_GITHUB]
-cd [NOMBRE_DE_LA_CARPETA_DEL_REPO]
